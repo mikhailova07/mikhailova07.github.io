@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /css/
+Disallow: /js/
+Disallow: /images/
+Allow: /
+
+Sitemap: https://mikhailova07.github.io/sitemap.xml
